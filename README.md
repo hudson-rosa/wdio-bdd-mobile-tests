@@ -1,4 +1,4 @@
-# LuxTrust mobile tests (Appium + WebdriverIO + TypeScript)
+# Mobile tests (Appium + WebdriverIO + TypeScript)
 
 ## Setup (macOS)
 1. Install Node.js LTS, Xcode, Android Studio (set ANDROID_HOME) and a JDK.
